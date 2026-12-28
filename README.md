@@ -1,7 +1,8 @@
 # TTCS2 - UART Terminal điều khiển LED từ PC
 
 Kho lưu trữ chứa toàn bộ mã nguồn VHDL và file ràng buộc chân `.xdc` cho kit FPGA **Digilent Arty A7-35T**.
-
+## File báo cáo overleaf
+https://drive.google.com/file/d/16-Q8LMU3j8CbYJ3Jsq3r1PCOnDMdSgg_/view?usp=drive_link
 ## Video demo sản phẩm chạy thực tế
 https://drive.google.com/drive/folders/13mDML85ejYFtRNJOlhcwiZwzhhJhC04N?usp=sharing
 ### Video 1: Test lệnh chuỗi "ENTER" (4 LED cùng sáng trong 5 giây rồi tự tắt)
