@@ -1,0 +1,11 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../TTCS2.srcs/sources_1/new/RS232_receiver_bai2.vhd" \
+"../../../../TTCS2.srcs/sources_1/new/clk_div.vhd" \
+"../../../../TTCS2.srcs/sources_1/new/counter.vhd" \
+"../../../../TTCS2.srcs/sources_1/new/fsm.vhd" \
+"../../../../TTCS2.srcs/sources_1/new/shifter.vhd" \
+"../../../../TTCS2.srcs/sim_1/new/tb_RS232_receiver.vhd" \
+
+# Do not sort compile order
+nosort

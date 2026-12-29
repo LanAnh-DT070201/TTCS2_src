@@ -1,0 +1,7 @@
+Time resolution is 1 ps
+Failure: Mo phong hoan tat!
+Time: 14808370 ns  Iteration: 0  Process: /tb_RS232_receiver/stim_proc  File: C:/Users/LENOVO/vivado/th8/TTCS2/TTCS2.srcs/sim_1/new/tb_RS232_receiver.vhd
+$finish called at time : 14808370 ns : File "C:/Users/LENOVO/vivado/th8/TTCS2/TTCS2.srcs/sim_1/new/tb_RS232_receiver.vhd" Line 106
+Failure: Mo phong hoan tat!
+Time: 29616740 ns  Iteration: 0  Process: /tb_RS232_receiver/stim_proc  File: C:/Users/LENOVO/vivado/th8/TTCS2/TTCS2.srcs/sim_1/new/tb_RS232_receiver.vhd
+$finish called at time : 29616740 ns : File "C:/Users/LENOVO/vivado/th8/TTCS2/TTCS2.srcs/sim_1/new/tb_RS232_receiver.vhd" Line 106
